@@ -23,7 +23,7 @@ export const content = {
         "Estudiante de la Tecnicatura Universitaria en Programación (UTN). Construyo aplicaciones web completas con React, Node.js y bases de datos SQL/NoSQL.",
       ctaProjects: "Ver proyectos",
       ctaCv: "Descargar CV",
-      cvFile: "/cv/CV-Jesus-Ortiz-ES.pdf",
+      cvFile: "/cv/CV de Leonardo Jesús Ortiz Full Stack.pdf",
     },
     about: {
       title: "Sobre mí",
@@ -101,7 +101,7 @@ export const content = {
         "Programming student at UTN (Argentina). I build end-to-end web applications using React, Node.js, and SQL/NoSQL databases.",
       ctaProjects: "View projects",
       ctaCv: "Download CV",
-      cvFile: "/cv/CV-Jesus-Ortiz-EN.pdf",
+      cvFile: "/cv/CV Leonardo Jesus Ortiz (English).pdf",
     },
     about: {
       title: "About Me",
